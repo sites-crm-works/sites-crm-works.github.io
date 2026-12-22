@@ -372,6 +372,7 @@ section[id] { scroll-margin-top: 84px; }
 .fresh-head { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 14px 40px; margin-bottom: 36px; }
 .fresh-head p { max-width: 26em; color: var(--muted); font-size: 16px; }
 .show { padding-bottom: 92px; }
+.show[data-work="steps"] { --panel: linear-gradient(150deg, #d9cbb8 0%, #8d2b38 58%, #3a0f17 100%); --accent: #8d2b38; }
 .show[data-work="caae"] { --panel: linear-gradient(150deg, #e2c293 0%, #7f8dbd 46%, #2d4379 100%); --accent: #b98d4d; }
 .show[data-work="endo"] { --panel: linear-gradient(140deg, #ffd9cb 0%, #e9e2f3 48%, #c3c6f2 100%); --accent: #f0593e; }
 .show[data-work="vayvoo"] { --panel: linear-gradient(180deg, #8fd0ff 0%, #cdeaff 58%, #ffe48f 100%); --accent: #ff7a2f; }
